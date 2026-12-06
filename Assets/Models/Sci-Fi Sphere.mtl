@@ -1,0 +1,15 @@
+# Blender MTL File: 'Sci-Fi Sphere.blend'
+# Material Count: 1
+
+newmtl Sci-Fi_Sphere
+Ns 333.062517
+Ka 0.866667 0.866667 0.866667
+Kd 0.090838 0.090838 0.090838
+Ks 0.271970 0.271970 0.271970
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 3
+map_Bump -bm 0.900000 Sci-Fi Sphere_Normal.jpg
+map_Ns Sci-Fi Sphere_Roughness.jpg
+refl Sci-Fi Sphere_Metallic.jpg
